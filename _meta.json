@@ -1,0 +1,7 @@
+{
+  "name": "pdf2markdown",
+  "version": "1.0.0",
+  "description": "PDF 转 Markdown 工具",
+  "author": "OpenClaw",
+  "tags": ["pdf", "markdown", "conversion"]
+}
